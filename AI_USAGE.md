@@ -12,3 +12,4 @@ készítsük el a maradék 3x3 helyeken a feltöltést ugyan ezzel a módszerrel
 ha viszont egyszer is a lehel 0 lehetséges számot ad ki egy helyre akkor kezdjük előről az egészet (a lehel az LEhet HELy)
 8. összeállítottam de ai-al debugolok
 9. pályának meg lett a megoldókulcsa, már csak a megoldandó pálya kell
+- a pályának a kitöltése 100% kézi kód

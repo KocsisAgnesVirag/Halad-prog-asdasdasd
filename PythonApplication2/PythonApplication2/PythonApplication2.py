@@ -773,8 +773,8 @@ szamlalo =0;
 while (szamlalo!=nehezseg):
     # Execute your code here
     beir = input('a hely és szám: ').strip().lower()
-    if (beir == 't'):
-        pass
+   
+     
     torol(20)
     
     # Tipp kérése
@@ -824,14 +824,17 @@ while (szamlalo!=nehezseg):
             if hely not in palya:
 
                 print('Nem létezõ mezõ!')
+                palyakiir(palya)
 
             elif len(szam) != 1 or szam not in '123456789':
 
                 print('Érvénytelen szám!')
+                palyakiir(palya)
 
             elif palya[hely] != '-':
 
                 print('Ez a mezõ már ki van töltve!')
+                palyakiir(palya)
 
             elif (palyameg[hely] == int(szam)):
 
@@ -840,10 +843,14 @@ while (szamlalo!=nehezseg):
                 palya[hely] = int(szam)
 
                 szamlalo = szamlalo + 1
+                
+                palyakiir(palya)
 
             else:
 
                 print('hell nah')
+                    
+                palyakiir(palya)
 
 torol(20)
 print("gratulálok nyertél!")
